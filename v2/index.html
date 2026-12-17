@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do You Remember Your Voice?</title>
+<meta name="claude:search" content="An interactive voicemail machine artwork about memory and the voice. You hold a white circle to record a short message after a tone, then each replay returns the voice more muffled, layered, fragmented and full of static until the message erases itself. Dark charcoal screen, red title, a ring that reacts to sound and handwritten captions that fade word by word.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;800&family=Nanum+Pen+Script&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="cv" aria-hidden="true"></canvas>
+
+<header>
+  <h1>Do you remember your voice?</h1>
+  <p id="status" aria-live="polite"><span class="dot"></span><span id="statusText">No messages</span></p>
+</header>
+
+<main>
+  <button id="hit" type="button" aria-label="Hold to record a voicemail"><span id="ask">Hold to speak</span></button>
+  <p id="words" class="note">Please leave a voicemail. Begin with a greeting, talk about anything (your day, what you ate, your favorite color), and end it the way you'd end a call.</p>
+</main>
+
+<footer>
+  <div>
+    <p id="say" aria-live="polite">Hold the circle to leave a voicemail. Speak after the tone.</p>
+    <p id="sub">Let go when you're done. You can also hold the space bar.</p>
+    <label class="pick" id="fileRow" hidden>Choose a voice memo<input type="file" id="file" accept="audio/*"></label>
+  </div>
+  <p id="fine">Nothing is saved. Your message disappears when you leave this page.<span id="capNote" hidden> Captions use your browser's speech recognition.</span></p>
+</footer>
+
+<script src="sketch.js"></script>
+</body>
+</html>
